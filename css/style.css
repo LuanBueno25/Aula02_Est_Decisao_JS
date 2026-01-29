@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ternarios{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.ter1, .ter2{
+    width: 160px;
+}
+
+button{
+    width: 75px;
+}
+
+.AtividadeImagem{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;   
+    margin-top: 50px; 
+}
+
+.image{
+    width: 250px;
+}
+
